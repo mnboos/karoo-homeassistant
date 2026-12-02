@@ -7,6 +7,12 @@
 /captures
 .externalNativeBuild
 .cxx
+
+# Android Studio signed build output and local signing keys
+/app/release/
+*.jks
+*.keystore
+
 .env
 docs
 .kotlin
